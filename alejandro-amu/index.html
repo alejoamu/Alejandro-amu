@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portafolio de Alejandro Amu, desarrollador Full Stack en Cali. Software, datos, automatización e inteligencia artificial.">
+<meta name="theme-color" content="#060814">
+<title>Portafolio — Alejandro Amu</title>
+<script>
+  if (location.protocol !== "file:" && /index\.html$/i.test(location.pathname)) {
+    history.replaceState(null, "", location.pathname.replace(/index\.html$/i, "") + location.search + location.hash);
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
+<div class="glow-cursor" aria-hidden="true"></div>
+
+<header class="header">
+  <nav class="nav" aria-label="Principal">
+    <a href="#inicio" class="logo">Alejandro <span>Amu</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span>
+    </button>
+    <ul class="nav-links" id="menu">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#competiciones">Competencias</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap-wide stage">
+      <div class="hero-portrait">
+        <div class="portrait-frame">
+          <img src="../assets/retrato.png" width="987" height="1594" alt="Retrato de Alejandro Amu">
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <h1 class="hero-name">Alejandro<br><span>Amu</span></h1>
+        <p class="hero-bio">Desarrollo <em>software full stack</em> y trabajo con <em>análisis de datos</em>, <em>automatización</em>, <em>inteligencia artificial</em> e integración de <em>servicios cloud</em>.</p>
+        <div class="hero-facts">
+          <p><small>Formación</small><strong>Ingeniería de Sistemas, Universidad Icesi</strong></p>
+          <p><small>Periodo</small><strong>Enero 2022 — Diciembre 2026</strong></p>
+        </div>
+        <nav class="social-rail" aria-label="Redes">
+          <a href="https://www.linkedin.com/in/alejoamu" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+          <a href="https://github.com/alejoamu" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-line"></i></a>
+        </nav>
+        <div class="hero-actions">
+          <a class="btn btn-resume" href="../ALEJANDRO%20AMU%20GARCIA%20-%20CV.pdf" download="Alejandro-Amu-Garcia-CV.pdf">Resume <i class="ri-file-list-3-line"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="sobre-mi">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">Sobre mí</p>
+        <h2 class="section-title">Software, datos e inteligencia artificial.</h2>
+        <div class="about-copy">
+          <p>Me interesa construir soluciones que <strong>resuelvan problemas reales</strong>, optimicen procesos y conecten distintas tecnologías.</p>
+          <p>Mi perfil combina desarrollo de software, pensamiento analítico, automatización e inteligencia artificial. Estudio Ingeniería de Sistemas en la Universidad Icesi de enero de 2022 a diciembre de 2026 y también he sido monitor académico en la universidad.</p>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><span>Nombre</span><b>Alejandro Amu</b></li>
+        <li><span>Profesión</span><b>Desarrollador Full Stack</b></li>
+        <li><span>Ubicación</span><b>Cali, Colombia</b></li>
+        <li><span>Formación</span><b>Ingeniería de Sistemas, Universidad Icesi · Enero 2022 — Diciembre 2026</b></li>
+        <li><span>Idiomas</span><b>Español nativo · Inglés B2</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="experiencia">
+    <div class="wrap">
+      <div class="work-switch" role="tablist" aria-label="Experiencia, monitorías, educación y certificaciones">
+        <button type="button" class="is-active" role="tab" data-work="exp" aria-selected="true">Experiencia <i class="ri-briefcase-4-line"></i></button>
+        <button type="button" role="tab" data-work="mon" aria-selected="false">Monitorías <i class="ri-presentation-line"></i></button>
+        <button type="button" role="tab" data-work="edu" aria-selected="false">Educación <i class="ri-graduation-cap-line"></i></button>
+        <button type="button" role="tab" data-work="cur" aria-selected="false">Certificaciones <i class="ri-award-line"></i></button>
+      </div>
+
+      <div data-panel="exp">
+        <article class="work-row">
+          <div>
+            <h3>Desarrollador Full Stack</h3>
+            <p class="work-place"><a href="https://methodus.com.co" target="_blank" rel="noopener">Methodus Colombia</a></p>
+          </div>
+          <p class="work-date"><span>Dic</span><span>2025</span><span>Act.</span></p>
+          <p class="work-desc">Desarrollo full stack de una plataforma educativa con Node.js, NestJS y PostgreSQL, integraciones, funciones de inteligencia artificial, chatbot de WhatsApp y despliegue en Google Cloud.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Practicante de Analítica</h3>
+            <p class="work-place">Fanalca · FN Tecnología</p>
+          </div>
+          <p class="work-date"><span>Jul</span><span>2026</span><span>Ene</span><span>2027</span></p>
+          <p class="work-desc">Automatización de procesos, agentes de IA con Microsoft Copilot, análisis de trazas y tableros en Power BI, además de soluciones en Python.</p>
+        </article>
+      </div>
+
+      <div data-panel="mon" hidden>
+        <article class="work-row">
+          <div>
+            <h3>Monitor de Sistemas Operativos</h3>
+            <p class="work-place">Universidad Icesi</p>
+          </div>
+          <p class="work-date"><span>Feb</span><span>2025</span><span>Act.</span></p>
+          <p class="work-desc">Revisión de actividades, laboratorios y exámenes del curso, y acompañamiento a los estudiantes.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Monitor de apoyo multimedia</h3>
+            <p class="work-place">Universidad Icesi</p>
+          </div>
+          <p class="work-date"><span>Feb</span><span>2024</span><span>Act.</span></p>
+          <p class="work-desc">Préstamo de equipos, salas y canales digitales, y soporte básico en las aulas.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Monitor académico</h3>
+            <p class="work-place">Universidad Icesi</p>
+          </div>
+          <p class="work-date"><span>Ago</span><span>2023</span><span>Act.</span></p>
+          <p class="work-desc">Tutorías en Algoritmos y Programación, Ingeniería de Software y Computación y Estructuras Discretas.</p>
+        </article>
+      </div>
+
+      <div data-panel="edu" hidden>
+        <article class="work-row">
+          <div>
+            <h3>Ingeniería de Sistemas</h3>
+            <p class="work-place">Universidad Icesi</p>
+          </div>
+          <p class="work-date"><span>Ene</span><span>2022</span><span>Dic</span><span>2026</span></p>
+          <p class="work-desc">Estudiante de Ingeniería de Sistemas. Curso relevante: aplicaciones móviles.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Bachillerato técnico</h3>
+            <p class="work-place">Santa Isabel de Hungría, sede Alfonso López</p>
+          </div>
+          <p class="work-date"><span>Feb</span><span>2016</span><span>Dic</span><span>2021</span></p>
+          <p class="work-desc">Bachiller técnico con especialidad en mantenimiento de computadores y programación. Reconocimiento: beca «Todas y Todos a estudiar».</p>
+        </article>
+      </div>
+
+      <div data-panel="cur" hidden>
+        <article class="work-row">
+          <div>
+            <h3>HTML, CSS y JavaScript</h3>
+            <p class="work-place">Codecademy</p>
+          </div>
+          <p class="work-date"><span>May</span><span>2024</span></p>
+          <p class="work-desc">Formación complementaria en desarrollo web.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Process Mining</h3>
+            <p class="work-place">Celonis</p>
+          </div>
+          <p class="work-date"><span>Sep</span><span>2023</span></p>
+          <p class="work-desc">Fundamentos académicos de process mining.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Excel básico</h3>
+            <p class="work-place">SENA</p>
+          </div>
+          <p class="work-date"><span>Nov</span><span>2023</span></p>
+          <p class="work-desc">Manejo básico de hojas de cálculo.</p>
+        </article>
+        <article class="work-row">
+          <div>
+            <h3>Mantenimiento de computadores</h3>
+            <p class="work-place">SENA</p>
+          </div>
+          <p class="work-date"><span>Jul</span><span>2021</span></p>
+          <p class="work-desc">Mantenimiento de computadores I y II.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="competiciones">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Participación</p>
+        <h2 class="section-title">Competencias</h2>
+      </div>
+      <div class="comp-grid">
+        <article class="comp-card">
+          <p class="comp-kicker">&lt;/&gt; Torneo de programación</p>
+          <p class="comp-meta">Universidad Icesi</p>
+          <p>Participación en el torneo de programación de la universidad.</p>
+        </article>
+        <article class="comp-card">
+          <p class="comp-kicker">&lt;/&gt; IEEE</p>
+          <p class="comp-meta">Septiembre 2025 — Actualidad · Universidad Icesi</p>
+          <p>Project manager en la rama IEEE de la Universidad Icesi.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="proyectos">
+    <div class="wrap-wide">
+      <div class="section-head reveal-item">
+        <p class="eyebrow">Proyectos</p>
+        <h2 class="section-title">Trabajos destacados</h2>
+      </div>
+
+      <div class="swiper projects__swiper">
+        <div class="swiper-wrapper">
+          <article class="project-card swiper-slide">
+            <span class="blob"></span>
+            <div class="project-top"><strong>01</strong><span>Web</span></div>
+            <div class="project-data">
+              <h3>Methodus</h3>
+              <div class="logo-row" aria-label="Node.js, NestJS, PostgreSQL y Google Cloud">
+                <img class="logo-word" src="../assets/logos/node.webp" width="108" height="42" alt="Node.js">
+                <img src="../assets/logos/nestjs.svg" width="42" height="42" alt="NestJS">
+                <img src="../assets/logos/sql.png" width="42" height="42" alt="SQL">
+                <img src="../assets/logos/gcp.png" width="42" height="42" alt="Google Cloud">
+              </div>
+              <div class="offer-info">
+                <p>Plataforma educativa full stack, con integraciones, funciones de inteligencia artificial, chatbot de WhatsApp y despliegue en Google Cloud.</p>
+              </div>
+              <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver resumen de Methodus">
+                <i class="ri-arrow-down-s-line"></i>
+              </button>
+            </div>
+            <div class="project-shot">
+              <img src="../assets/methodus.png" width="1024" height="509" alt="Plataforma educativa Methodus">
+              <a class="project-go" href="https://methodus.com.co" target="_blank" rel="noopener" aria-label="Abrir Methodus"><i class="ri-arrow-right-up-long-line"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card swiper-slide">
+            <span class="blob"></span>
+            <div class="project-top"><strong>02</strong><span>API</span></div>
+            <div class="project-data">
+              <h3>DevOps Sandbox</h3>
+              <div class="logo-row" aria-label="Java, Spring Boot y PostgreSQL">
+                <img src="../assets/logos/java.svg" width="42" height="42" alt="Java">
+                <img src="../assets/logos/spring.webp" width="42" height="42" alt="Spring Boot">
+                <img src="../assets/logos/sql.png" width="42" height="42" alt="PostgreSQL">
+              </div>
+              <div class="offer-info">
+                <p>API REST en Spring Boot y PostgreSQL para guías metodológicas, fases, pasos y recursos.</p>
+              </div>
+              <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver resumen de DevOps Sandbox">
+                <i class="ri-arrow-down-s-line"></i>
+              </button>
+            </div>
+            <div class="project-shot">
+              <img src="../assets/devops-sandbox.png" width="1553" height="766" alt="Guía metodológica de DevOps Sandbox">
+              <a class="project-go" href="https://github.com/alejoamu/DevOps-SandBox-BackEnd" target="_blank" rel="noopener" aria-label="Abrir DevOps Sandbox"><i class="ri-arrow-right-up-long-line"></i></a>
+            </div>
+          </article>
+
+          <article class="project-card swiper-slide">
+            <span class="blob"></span>
+            <div class="project-top"><strong>03</strong><span>Microservicios</span></div>
+            <div class="project-data">
+              <h3>Gestión de biblioteca</h3>
+              <div class="logo-row" aria-label="Java y Spring Boot">
+                <img src="../assets/logos/java.svg" width="42" height="42" alt="Java">
+                <img src="../assets/logos/spring.webp" width="42" height="42" alt="Spring Boot">
+              </div>
+              <div class="offer-info">
+                <p>Microservicios de usuarios, catálogo, préstamos y notificaciones, con seguridad JWT y documentación OpenAPI.</p>
+              </div>
+              <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver resumen de Gestión de biblioteca">
+                <i class="ri-arrow-down-s-line"></i>
+              </button>
+            </div>
+            <div class="project-shot">
+              <img src="../assets/gestion-biblioteca.png" width="1184" height="838" alt="Pruebas de la API de Gestión de biblioteca">
+              <a class="project-go" href="https://github.com/alejoamu/Gestion-De-Biblioteca" target="_blank" rel="noopener" aria-label="Abrir Gestión de biblioteca"><i class="ri-arrow-right-up-long-line"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <div class="more-projects wrap">
+        <p>Espacio reservado para otros proyectos de GitHub.</p>
+        <a href="https://github.com/alejoamu" target="_blank" rel="noopener">github.com/alejoamu <i class="ri-arrow-right-up-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="habilidades">
+    <div class="wrap">
+      <div class="section-head section-head--center">
+        <h2 class="section-title">Lo que <span class="accent">ofrezco</span></h2>
+      </div>
+      <div class="offer-grid">
+        <article class="offer-card">
+          <span class="blob"></span>
+          <h3>Front-end</h3>
+          <p>Interfaces web con HTML, CSS, JavaScript, React y Next.js.</p>
+          <div class="logo-row" aria-label="HTML, CSS, JavaScript, React y Next.js">
+            <img src="../assets/logos/html.webp" width="42" height="42" alt="HTML">
+            <img src="../assets/logos/css.webp" width="42" height="42" alt="CSS">
+            <img class="logo-js" src="../assets/logos/js.png" width="42" height="42" alt="JavaScript">
+            <svg viewBox="0 0 48 48" role="img" aria-label="React"><circle cx="24" cy="24" r="3.2" fill="#9ec5ff"/><ellipse cx="24" cy="24" rx="16" ry="6.2" fill="none" stroke="#9ec5ff" stroke-width="2"/><ellipse cx="24" cy="24" rx="16" ry="6.2" fill="none" stroke="#9ec5ff" stroke-width="2" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="16" ry="6.2" fill="none" stroke="#9ec5ff" stroke-width="2" transform="rotate(120 24 24)"/></svg>
+            <img class="logo-next" src="../assets/logos/nextjs.svg" width="42" height="42" alt="Next.js">
+          </div>
+          <div class="offer-info">
+            <h4>Habilidades</h4>
+            <ul class="offer-pills">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Next.js</li>
+            </ul>
+          </div>
+          <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver front-end">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </article>
+
+        <article class="offer-card">
+          <span class="blob blob-right"></span>
+          <h3>Back-end</h3>
+          <p>APIs, bases de datos y despliegue en la nube.</p>
+          <div class="logo-row" aria-label="Node.js, NestJS y Java">
+            <img class="logo-word" src="../assets/logos/node.webp" width="108" height="42" alt="Node.js">
+            <img src="../assets/logos/nestjs.svg" width="42" height="42" alt="NestJS">
+            <img src="../assets/logos/java.svg" width="42" height="42" alt="Java">
+          </div>
+          <div class="offer-info">
+            <h4>Habilidades</h4>
+            <ul class="offer-pills">
+              <li>Node.js</li><li>NestJS</li><li>Java</li><li>APIs REST</li>
+              <li>PostgreSQL</li><li>SQL</li><li>Google Cloud SQL</li>
+              <li>AWS</li><li>Google Cloud Platform</li>
+            </ul>
+          </div>
+          <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver back-end">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </article>
+
+        <article class="offer-card">
+          <span class="blob"></span>
+          <h3>Datos</h3>
+          <p>Análisis de datos, automatización y visualización.</p>
+          <div class="logo-row" aria-label="Python, SQL y Power BI">
+            <img src="../assets/logos/python.png" width="42" height="42" alt="Python">
+            <img src="../assets/logos/sql.png" width="42" height="42" alt="SQL">
+            <img src="../assets/logos/powerbi.webp" width="42" height="42" alt="Power BI">
+          </div>
+          <div class="offer-info">
+            <h4>Habilidades</h4>
+            <ul class="offer-pills">
+              <li>Python</li><li>SQL</li><li>Power BI</li><li>Microsoft Copilot</li>
+            </ul>
+          </div>
+          <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver datos">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </article>
+
+        <article class="offer-card">
+          <span class="blob blob-right"></span>
+          <h3>Herramientas</h3>
+          <p>Versiones, contenedores, diseño y automatización de procesos.</p>
+          <div class="logo-row" aria-label="Git, Docker, VS Code y Figma">
+            <img src="../assets/logos/git.svg" width="42" height="42" alt="Git">
+            <img src="../assets/logos/docker.png" width="42" height="42" alt="Docker">
+            <img src="../assets/logos/vscode.webp" width="42" height="42" alt="VS Code">
+            <img src="../assets/logos/figma.png" width="42" height="42" alt="Figma">
+          </div>
+          <div class="offer-info">
+            <h4>Herramientas</h4>
+            <ul class="offer-pills">
+              <li>Git</li><li>Docker</li><li>VS Code</li><li>Figma</li>
+              <li>Copilot Studio</li><li>Microsoft Graph API</li><li>Zapier</li>
+              <li>IA generativa</li><li>Automatización</li>
+            </ul>
+          </div>
+          <button class="offer-toggle" type="button" aria-expanded="false" aria-label="Ver herramientas">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </article>
+      </div>
+      <p class="soft soft--center"><b>Habilidades blandas.</b> Adaptabilidad, resiliencia, pensamiento analítico, proactividad, trabajo en equipo, aprendizaje continuo y resolución de problemas.</p>
+    </div>
+  </section>
+
+  <section class="block contact" id="contacto">
+    <div class="wrap">
+      <h2 class="section-title">Contáctame</h2>
+      <p class="contact-lead">Cuéntame sobre tu próximo proyecto.</p>
+      <button class="copy-email" type="button" id="copy-btn">Copiar correo <i class="ri-file-copy-line"></i></button>
+      <p id="contact-email" class="sr-only">alejoamu2@gmail.com</p>
+
+      <div class="contact-cols">
+        <div class="contact-stack">
+          <div>
+            <h3>Correo</h3>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=alejoamu2@gmail.com" target="_blank" rel="noopener">alejoamu2@gmail.com</a>
+          </div>
+          <div>
+            <h3>Ubicación</h3>
+            <p>Cali, Colombia</p>
+          </div>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <ul class="contact-links">
+            <li><a href="https://www.linkedin.com/in/alejoamu" target="_blank" rel="noopener">LinkedIn <i class="ri-arrow-right-up-line"></i></a></li>
+            <li><a href="https://github.com/alejoamu" target="_blank" rel="noopener">GitHub <i class="ri-arrow-right-up-line"></i></a></li>
+            <li><a href="../ALEJANDRO%20AMU%20GARCIA%20-%20CV.pdf" download="Alejandro-Amu-Garcia-CV.pdf">Descargar CV <i class="ri-arrow-right-up-line"></i></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Escríbeme</h3>
+          <ul class="contact-links">
+            <li><a href="https://wa.me/573186815418" target="_blank" rel="noopener">WhatsApp <i class="ri-arrow-right-up-line"></i></a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=alejoamu2@gmail.com" target="_blank" rel="noopener">Correo <i class="ri-arrow-right-up-line"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> Alejandro Amu</span>
+    <span>Desarrollador Full Stack · Cali</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+<script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
+<script src="../js/main.js" defer></script>
+</body>
+</html>
+
